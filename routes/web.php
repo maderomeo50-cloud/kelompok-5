@@ -1,6 +1,6 @@
 <?php
 
-use App\Http\Controllers\AboutController;
+use App\Http\Controllers\WidiController;
 use App\Http\Controllers\TopupController;
 use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\RomeoController;
@@ -12,7 +12,7 @@ Route::get('/', function () {
 
 Route::get('/topup', [TopupController::class, 'index'])->name('topup.index');
 Route::post('/topup', [TopupController::class, 'store'])->name('topup.store');
-Route::get('/tentang-saya', [AboutController::class, 'index'])->name('about');
+Route::get('/widi', [WidiController::class, 'index'])->name('widi');
 Route::get('/romeo', [RomeoController::class, 'index'])->name('romeo');
 Route::view('dashboard', 'dashboard')
     ->middleware(['auth', 'verified'])
