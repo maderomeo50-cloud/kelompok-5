@@ -21,6 +21,6 @@ class WidiController extends Controller
             'github' => 'widii00',
         ];
 
-        return view('about', compact('profil'));
+        return view('widi', compact('profil'));
     }
 }
