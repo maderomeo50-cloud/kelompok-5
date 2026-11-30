@@ -3,13 +3,17 @@
 use App\Http\Controllers\AboutController;
 use App\Http\Controllers\TopupController;
 use Illuminate\Support\Facades\Route;
+use App\Http\Controllers\RomeoController;
 use Livewire\Volt\Volt;
 
-Route::get('/', [TopupController::class, 'index'])->name('home');
+Route::get('/', function () {
+    return view('portal');
+})->name('home');
+
 Route::get('/topup', [TopupController::class, 'index'])->name('topup.index');
 Route::post('/topup', [TopupController::class, 'store'])->name('topup.store');
 Route::get('/tentang-saya', [AboutController::class, 'index'])->name('about');
-
+Route::get('/romeo', [RomeoController::class, 'index'])->name('romeo');
 Route::view('dashboard', 'dashboard')
     ->middleware(['auth', 'verified'])
     ->name('dashboard');
