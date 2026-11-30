@@ -42,7 +42,6 @@
                 <span style="font-size: 13px; color: #a3e635; font-weight: bold;">Lihat About Saya &rarr;</span>
             </a>
 
-            <!-- TEMAN KELOMPOK BISA MENAMBAHKAN KARTU MEREKA DI BAWAH BARIS INI -->
 
         </div>
 
