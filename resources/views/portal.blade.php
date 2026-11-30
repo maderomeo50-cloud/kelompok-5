@@ -15,7 +15,7 @@
             Silakan pilih profil anggota di bawah ini untuk melihat halaman <em>About</em> masing-masing, atau langsung masuk ke aplikasi utama <strong>WRB.Store</strong>.
         </p>
 
-        <!-- Daftar Kartu Anggota Kelompok (Teman-teman tinggal copy-paste blok kartu di bawah ini setelah git pull) -->
+        <!-- Daftar Kartu Anggota Kelompok -->
         <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin-bottom: 32px;">
             
             <!-- Kartu 1: Made Romeo -->
@@ -26,24 +26,23 @@
                 <span style="font-size: 13px; color: #a3e635; font-weight: bold;">Lihat About Saya &rarr;</span>
             </a>
 
-<<<<<<< HEAD
-            <!-- TEMAN KELOMPOK BISA MENAMBAHKAN KARTU MEREKA DI BAWAH BARIS INI -->
-             <!-- Kartu 2: I Nyoman Widiantara -->
-         <a href="/widi" style="text-decoration: none; background-color: #1f2937; border: 1px solid #374151; border-radius: 12px; padding: 20px; color: inherit; display: block;">
-             <div style="font-size: 12px; color: #a3e635; font-weight: bold; margin-bottom: 4px;">NIM: 2413231008</div>
-             <div style="font-size: 18px; font-weight: bold; margin-bottom: 6px;">I Nyoman Widiantara</div>
-             <div style="font-size: 13px; color: #9ca3af; margin-bottom: 14px;">Informatika • UHN I Gusti Bagus Sugriwa</div>
-             <span style="font-size: 13px; color: #a3e635; font-weight: bold;">Lihat About Saya &rarr;</span>
-         </a>
-=======
-           <!-- Kartu 2: Kadek Bagiantara Putra (Tambahkan ini) -->
+            <!-- Kartu 2: I Nyoman Widiantara -->
+            <a href="/widi" style="text-decoration: none; background-color: #1f2937; border: 1px solid #374151; border-radius: 12px; padding: 20px; color: inherit; display: block;">
+                <div style="font-size: 12px; color: #a3e635; font-weight: bold; margin-bottom: 4px;">NIM: 2413231008</div>
+                <div style="font-size: 18px; font-weight: bold; margin-bottom: 6px;">I Nyoman Widiantara</div>
+                <div style="font-size: 13px; color: #9ca3af; margin-bottom: 14px;">Informatika • UHN I Gusti Bagus Sugriwa</div>
+                <span style="font-size: 13px; color: #a3e635; font-weight: bold;">Lihat About Saya &rarr;</span>
+            </a>
+
+            <!-- Kartu 3: Kadek Bagiantara Putra -->
             <a href="/bagia" style="text-decoration: none; background-color: #1f2937; border: 1px solid #374151; border-radius: 12px; padding: 20px; color: inherit; display: block;">
                 <div style="font-size: 12px; color: #a3e635; font-weight: bold; margin-bottom: 4px;">NIM: 2413231012</div>
                 <div style="font-size: 18px; font-weight: bold; margin-bottom: 6px;">Kadek Bagiantara Putra</div>
                 <div style="font-size: 13px; color: #9ca3af; margin-bottom: 14px;">Informatika • UHN I Gusti Bagus Sugriwa</div>
                 <span style="font-size: 13px; color: #a3e635; font-weight: bold;">Lihat About Saya &rarr;</span>
             </a>
->>>>>>> b85ec8f (Menambahkan about dan bagia.blade.php)
+
+            <!-- TEMAN KELOMPOK BISA MENAMBAHKAN KARTU MEREKA DI BAWAH BARIS INI -->
 
         </div>
 
