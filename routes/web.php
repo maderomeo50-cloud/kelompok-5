@@ -14,8 +14,14 @@ Route::get('/', function () {
 Route::get('/topup', [TopupController::class, 'index'])->name('topup.index');
 Route::post('/topup', [TopupController::class, 'store'])->name('topup.store');
 Route::get('/bagia', [BagiaController::class, 'index'])->name('bagia');
-Route::get('/widi', [WidiController::class, 'index'])->name('widi');
 Route::get('/romeo', [RomeoController::class, 'index'])->name('romeo');
+// Route Halaman & CRUD Widi
+Route::get('/widi', [WidiController::class, 'index'])->name('widi');
+Route::post('/widi/projects', [WidiController::class, 'store'])->name('widi.store');
+Route::put('/widi/projects/{project}', [WidiController::class, 'update'])->name('widi.update');
+Route::delete('/widi/projects/{project}', [WidiController::class, 'destroy'])->name('widi.destroy');
+
+
 
 Route::view('dashboard', 'dashboard')
     ->middleware(['auth', 'verified'])

@@ -2,6 +2,7 @@
 
 namespace App\Http\Controllers;
 
+use App\Models\WidiProject;
 use Illuminate\Http\Request;
 
 class WidiController extends Controller
@@ -21,6 +22,44 @@ class WidiController extends Controller
             'github' => 'widii00',
         ];
 
-        return view('widi', compact('profil'));
+        $projects = WidiProject::latest()->get();
+
+        return view('widi', compact('profil', 'projects'));
+    }
+
+    public function store(Request $request)
+    {
+        $validated = $request->validate([
+            'judul' => 'required|string|max:100',
+            'kategori' => 'required|string|max:50',
+            'deskripsi' => 'required|string',
+        ]);
+
+        WidiProject::create($validated);
+
+        return redirect()->route('widi')
+            ->with('success', 'Proyek baru berhasil ditambahkan!');
+    }
+
+    public function update(Request $request, WidiProject $project)
+    {
+        $validated = $request->validate([
+            'judul' => 'required|string|max:100',
+            'kategori' => 'required|string|max:50',
+            'deskripsi' => 'required|string',
+        ]);
+
+        $project->update($validated);
+
+        return redirect()->route('widi')
+            ->with('success', 'Data proyek berhasil diperbarui!');
+    }
+
+    public function destroy(WidiProject $project)
+    {
+        $project->delete();
+
+        return redirect()->route('widi')
+            ->with('success', 'Data proyek berhasil dihapus!');
     }
 }
