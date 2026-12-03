@@ -21,7 +21,11 @@ Route::post('/widi/projects', [WidiController::class, 'store'])->name('widi.stor
 Route::put('/widi/projects/{project}', [WidiController::class, 'update'])->name('widi.update');
 Route::delete('/widi/projects/{project}', [WidiController::class, 'destroy'])->name('widi.destroy');
 
-
+// Route Halaman & CRUD Romeo
+Route::get('/romeo', [RomeoController::class, 'index'])->name('romeo');
+Route::post('/romeo/projects', [RomeoController::class, 'store'])->name('romeo.store');
+Route::put('/romeo/projects/{project}', [RomeoController::class, 'update'])->name('romeo.update');
+Route::delete('/romeo/projects/{project}', [RomeoController::class, 'destroy'])->name('romeo.destroy');
 
 Route::view('dashboard', 'dashboard')
     ->middleware(['auth', 'verified'])
