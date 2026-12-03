@@ -14,6 +14,9 @@ Route::get('/', function () {
 Route::get('/topup', [TopupController::class, 'index'])->name('topup.index');
 Route::post('/topup', [TopupController::class, 'store'])->name('topup.store');
 Route::get('/bagia', [BagiaController::class, 'index'])->name('bagia');
+Route::post('/bagia/projects', [BagiaController::class, 'store'])->name('bagia.store');
+Route::put('/bagia/projects/{project}', [BagiaController::class, 'update'])->name('bagia.update');
+Route::delete('/bagia/projects/{project}', [BagiaController::class, 'destroy'])->name('bagia.destroy');
 Route::get('/romeo', [RomeoController::class, 'index'])->name('romeo');
 // Route Halaman & CRUD Widi
 Route::get('/widi', [WidiController::class, 'index'])->name('widi');
